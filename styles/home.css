@@ -1,0 +1,195 @@
+.primero {
+display: flex;
+justify-content: space-between;
+align-items: center;
+background-color: #151a21;
+padding: 15px 40px;
+flex-wrap: wrap;
+}
+
+.logo {
+font-size: 1.5em;
+font-weight: bold;
+color: #00aaff;
+}
+
+.link {
+list-style: none;
+display: flex;
+gap: 25px;
+}
+
+.link a {
+text-decoration: none;
+color: white;
+font-weight: 500;
+}
+
+.link a:hover {
+color: #00aaff;
+}
+
+.boton {
+display: flex;
+gap: 10px;
+}
+
+.bot1 {
+border: 1px solid #00aaff;
+background: transparent;
+color: #00aaff;
+padding: 8px 15px;
+border-radius: 8px;
+cursor: pointer;
+}
+
+.bot1:hover {
+background: #00aaff;
+color: white;
+}
+
+.bot2 {
+background: #0077ff;
+border: none;
+color: white;
+padding: 8px 15px;
+border-radius: 8px;
+cursor: pointer;
+}
+
+.bot2:hover {
+background: #0099ff;
+}
+
+
+
+.contenido {
+background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+            url('https://www.hatcollective.com/wp-content/uploads/2022/08/360-workspace-kita-e2-open-office.jpg') no-repeat center/cover;
+text-align: center;
+padding: 120px 20px;
+}
+
+.segundo h1 {
+font-size: 2.5em;
+margin-bottom: 15px;
+}
+
+.segundo p {
+font-size: 1.2em;
+margin-bottom: 30px;
+}
+
+.busqueda {
+display: flex;
+justify-content: center;
+max-width: 600px;
+margin: 0 auto;
+}
+
+.busqueda input {
+width: 70%;
+padding: 12px;
+border: none;
+border-radius: 8px 0 0 8px;
+outline: none;
+}
+
+.busqueda button {
+padding: 12px 20px;
+border: none;
+background: #00aaff;
+color: white;
+font-weight: bold;
+border-radius: 0 8px 8px 0;
+cursor: pointer;
+}
+
+.busqueda button:hover {
+background: #0077ff;
+}
+
+
+
+.tarjetas {
+text-align: center;
+padding: 60px 20px;
+background-color: #10141a;
+}
+
+.tarjetas h2 {
+font-size: 2em;
+margin-bottom: 10px;
+}
+
+.tarjetas p {
+max-width: 700px;
+margin: 0 auto 40px;
+color: #ccc;
+}
+
+.bloques {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.bloque {
+background: #1b2027;
+padding: 25px;
+border-radius: 12px;
+width: 300px;
+text-align: left;
+}
+
+.bloque h3 {
+color: #00aaff;
+margin-bottom: 10px;
+}
+
+.bloque p {
+color: #ccc;
+}
+
+
+footer {
+text-align: center;
+padding: 20px;
+background: #0a0d12;
+color: #888;
+font-size: 0.9em;
+}
+
+
+@media (max-width: 768px) {
+.primero {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.link {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.busqueda {
+    flex-direction: column;
+}
+
+.busqueda input {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.busqueda button {
+    width: 100%;
+    border-radius: 8px;
+}
+
+.segundo h1 {
+    font-size: 1.8em;
+}
+}
